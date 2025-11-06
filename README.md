@@ -91,6 +91,3 @@ starting from a seed word or phrase. It uses sequence modeling to understand lan
 ## 👨‍💻 Author
 
 **Himanshu Sahu**  
-
-> “The limits of my language mean the limits of my world.”  
-> — Ludwig Wittgenstein
